@@ -252,7 +252,6 @@ public class Game{
                 String command = input.nextLine();
                 command = command.toLowerCase();
                 switch(command){ //Switch case that decides what to do based on what the user inputs.
-                    case "help "     : System.out.println("Help\n---------------\nCommands");
                     case "party"     : if (quest==13) {
                                             quest++;story++;
                                             System.out.println(giveStory(story, houseName));
